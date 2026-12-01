@@ -585,7 +585,7 @@ const MyTrips = () => {
                               <XCircle className="w-4 h-4 mr-2" />
                               Cancel
                             </Button>
-                            <Button
+                            <Button aria-label="Delete"
                               variant="ghost"
                               size="icon"
                               className="text-destructive hover:bg-destructive/10"
